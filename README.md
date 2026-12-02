@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/ExtremeGRecomp-AppImage)](https://github.com/pkgforge-dev/ExtremeGRecomp-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://gitlab.com/sonicdcer/ExtremeGRecomp/-/raw/main/icons/512.png?ref_type=heads" width="128" />
+  <img src="./icon.png" width="128" />
 </p>
 
 
